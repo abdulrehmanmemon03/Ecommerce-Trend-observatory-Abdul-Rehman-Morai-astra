@@ -2,8 +2,8 @@ from datetime import datetime, timezone
 import time
 import json
 import requests
-from .base import BaseConnector, ConnectorResult
-from ..config import META_ACCESS_TOKEN, META_GRAPH_API_VERSION, REQUEST_TIMEOUT
+from base import BaseConnector, ConnectorResult
+from config import META_ACCESS_TOKEN, META_GRAPH_API_VERSION, REQUEST_TIMEOUT
 
 class MetaAdLibraryConnector(BaseConnector):
     provider = "meta_ad_library"
