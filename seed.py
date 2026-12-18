@@ -1,6 +1,6 @@
 from datetime import date, timedelta
 import random
-from .database import connect
+from database import connect
 
 COUNTRIES = [
  ("US","United States","USD","en","North America"),("CA","Canada","CAD","en","North America"),
