@@ -33,13 +33,13 @@ SCHEDULER_ENABLED = _enabled("SCHEDULER_ENABLED", "true")
 INGEST_INTERVAL_HOURS = max(1, int(_setting("INGEST_INTERVAL_HOURS", "12")))
 REQUEST_TIMEOUT = float(_setting("REQUEST_TIMEOUT", "25"))
 
-# Google Trends: pytrends is an unofficial client for the public Trends interface.
+# Google Trends public interface through pytrends (unofficial; no API key).
 TRENDS_ENABLED = _enabled("TRENDS_ENABLED", "true")
 TRENDS_TIMEFRAME = str(_setting("TRENDS_TIMEFRAME", "today 3-m"))
 TRENDS_GEO = str(_setting("TRENDS_GEO", ""))
 
-# Google Ads API (official; requires developer token and OAuth credentials).
-GOOGLE_ADS_DEVELOPER_TOKEN = str(_setting("GOOGLE_ADS_DEVELOPER_TOKEN", ""))
+# Google Ads API OAuth. Since September 2026, access is managed per Cloud project;
+# legacy developer-token configuration is intentionally no longer required.
 GOOGLE_ADS_CLIENT_ID = str(_setting("GOOGLE_ADS_CLIENT_ID", ""))
 GOOGLE_ADS_CLIENT_SECRET = str(_setting("GOOGLE_ADS_CLIENT_SECRET", ""))
 GOOGLE_ADS_REFRESH_TOKEN = str(_setting("GOOGLE_ADS_REFRESH_TOKEN", ""))
@@ -47,11 +47,10 @@ GOOGLE_ADS_CUSTOMER_ID = str(_setting("GOOGLE_ADS_CUSTOMER_ID", "")).replace("-"
 GOOGLE_ADS_LOGIN_CUSTOMER_ID = str(_setting("GOOGLE_ADS_LOGIN_CUSTOMER_ID", "")).replace("-", "")
 GOOGLE_ADS_API_VERSION = str(_setting("GOOGLE_ADS_API_VERSION", "v26"))
 
-# Meta Ad Library API. Availability depends on Meta's access approval and regional rules.
+# Meta Ad Library API. Token must have the access/permissions Meta requires.
 META_ACCESS_TOKEN = str(_setting("META_ACCESS_TOKEN", ""))
-META_GRAPH_API_VERSION = str(_setting("META_GRAPH_API_VERSION", "v23.0"))
+META_GRAPH_API_VERSION = str(_setting("META_GRAPH_API_VERSION", "v27.0"))
 
-# Product seed terms can be changed without code edits.
 _terms = _setting(
     "PRODUCT_TERMS",
     "portable blender,led skincare mask,pet water fountain,mini thermal printer,air fryer liners",
