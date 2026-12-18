@@ -1,0 +1,3 @@
+product_id,country_code,observed_on,search_index,search_volume,estimated_units,price,ad_status,competitor_count,source,confidence
+1,DE,2026-12-01,76,8200,900,34.99,active,8,csv_import,0.55
+1,IT,2026-12-01,68,4600,520,36.99,unknown,5,csv_import,0.45

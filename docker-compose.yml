@@ -1,0 +1,14 @@
+services:
+  observatory:
+    build: .
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_PATH: /app/data/observatory.db
+    volumes:
+      - observatory_data:/app/data
+    restart: unless-stopped
+volumes:
+  observatory_data:
