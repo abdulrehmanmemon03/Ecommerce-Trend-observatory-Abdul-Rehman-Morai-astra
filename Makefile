@@ -2,6 +2,6 @@
 install:
 	python -m pip install -r requirements.txt
 run:
-	uvicorn app.main:app --reload
+	streamlit run main.py
 test:
 	pytest -q
