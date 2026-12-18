@@ -1,4 +1,4 @@
-# Worldwide E-commerce Trend Observatory — Version 2
+# Worldwide E-commerce Trend Observatory — Abdul Rehman Morai Repo
 
 A runnable, low-budget market-intelligence application with provider adapters, persistent provenance, scheduled ingestion, manual collection, and explicit `real` / `estimated` / `user_supplied` / `unavailable` statuses.
 
