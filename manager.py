@@ -1,11 +1,11 @@
 from datetime import datetime, timezone
 import json
-from .trends import GoogleTrendsConnector
-from .google_ads import GoogleAdsKeywordConnector
-from .meta_ads import MetaAdLibraryConnector
-from .base import ConnectorResult
-from ..database import connect
-from ..config import PRODUCT_TERMS
+from trends import GoogleTrendsConnector
+from google_ads import GoogleAdsKeywordConnector
+from meta_ads import MetaAdLibraryConnector
+from base import ConnectorResult
+from database import connect
+from config import PRODUCT_TERMS
 
 COUNTRY_CODES = ["US","CA","GB","DE","FR","IT","ES","NL","AE","SA","IN","PK","JP","AU","BR","MX","ZA","SG","MY","PH"]
 
