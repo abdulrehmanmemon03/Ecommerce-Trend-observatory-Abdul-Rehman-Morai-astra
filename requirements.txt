@@ -1,6 +1,7 @@
 streamlit>=1.41,<2
 pandas>=2.2,<4
 requests>=2.32,<3
+urllib3>=1.26.18,<2
 python-dotenv>=1.0,<2
 pytrends>=4.9,<5
 pytest>=8.3,<9
