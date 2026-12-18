@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 import time
-from .base import BaseConnector, ConnectorResult
-from ..config import TRENDS_ENABLED, TRENDS_TIMEFRAME, REQUEST_TIMEOUT
+from base import BaseConnector, ConnectorResult
+from config import TRENDS_ENABLED, TRENDS_TIMEFRAME, REQUEST_TIMEOUT
 
 class GoogleTrendsConnector(BaseConnector):
     provider = "google_trends_public_interface"
